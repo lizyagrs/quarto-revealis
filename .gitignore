@@ -1,0 +1,6 @@
+/.quarto/
+**/*.quarto_ipynb
+
+/_slides/
+
+/site_libs/
